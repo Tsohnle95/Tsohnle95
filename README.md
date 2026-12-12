@@ -1,6 +1,6 @@
 <img src="assets/river.svg" width="100%" alt="An evening train crosses the river below the Edmonton skyline">
 
-### Hi, I’m Tylon Sohnle.
+### Hi, I’m Ty.
 
 I design and build software in Edmonton, Alberta.
 
