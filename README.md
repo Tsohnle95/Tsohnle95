@@ -2,7 +2,7 @@
 
 ### Hi, I’m Ty.
 
-I design and build software in Edmonton, Alberta.
+I design and build software.
 
 <p align="left">
   <img src="assets/Html5.svg" width="32" alt="HTML5" title="HTML5">
